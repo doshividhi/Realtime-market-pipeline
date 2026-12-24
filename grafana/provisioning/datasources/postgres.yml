@@ -1,0 +1,15 @@
+apiVersion: 1
+datasources:
+  - name: Market DB
+    uid: market-db
+    type: grafana-postgresql-datasource
+    url: timescaledb:5432
+    user: market
+    isDefault: true
+    secureJsonData:
+      password: market
+    jsonData:
+      database: market
+      sslmode: disable
+      timescaledb: true
+      postgresVersion: 1700

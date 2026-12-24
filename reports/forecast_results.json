@@ -1,0 +1,89 @@
+{
+  "data": {
+    "source": "Bitstamp BTC/USD 1-minute candles",
+    "minutes": 1031263,
+    "hours": 17016,
+    "train": [
+      "2025-01-14",
+      "2025-12-31",
+      8446
+    ],
+    "valid": [
+      "2026-01-01",
+      "2026-02-28",
+      1416
+    ],
+    "test": [
+      "2026-03-01",
+      "2026-12-24",
+      7154
+    ]
+  },
+  "volatility_next_hour": {
+    "Persistence (last hour)": {
+      "rmse": 0.3964,
+      "mae": 0.3002,
+      "r2": 0.6215,
+      "qlike": 0.4399,
+      "seconds_to_train": 0.0,
+      "rmse_vs_persistence_pct": 0.0
+    },
+    "EWMA": {
+      "rmse": 0.3832,
+      "mae": 0.2938,
+      "r2": 0.6462,
+      "qlike": 0.4018,
+      "seconds_to_train": 0.0,
+      "tuned_decay": 0.2,
+      "rmse_vs_persistence_pct": 3.3
+    },
+    "HAR (1h, 1d, 1w)": {
+      "rmse": 0.3651,
+      "mae": 0.2748,
+      "r2": 0.6789,
+      "qlike": 0.3608,
+      "seconds_to_train": 0.0,
+      "rmse_vs_persistence_pct": 7.9
+    },
+    "HAR + clock + flow": {
+      "rmse": 0.3483,
+      "mae": 0.2617,
+      "r2": 0.7077,
+      "qlike": 0.3336,
+      "seconds_to_train": 0.0,
+      "rmse_vs_persistence_pct": 12.1
+    },
+    "Gradient boosting (all features)": {
+      "rmse": 0.3387,
+      "mae": 0.2521,
+      "r2": 0.7236,
+      "qlike": 0.3194,
+      "seconds_to_train": 0.7,
+      "rmse_vs_persistence_pct": 14.6
+    },
+    "LSTM (48-hour sequence + features)": {
+      "rmse": 0.3254,
+      "mae": 0.2412,
+      "r2": 0.7449,
+      "qlike": 0.2943,
+      "seconds_to_train": 32.3,
+      "best_epoch": [
+        21,
+        14,
+        25
+      ],
+      "rmse_vs_persistence_pct": 17.9
+    }
+  },
+  "direction_next_hour": {
+    "test_up_share": 0.493,
+    "logistic": {
+      "accuracy": 0.4923,
+      "roc_auc": 0.4974
+    },
+    "boosting": {
+      "accuracy": 0.5159,
+      "roc_auc": 0.5138
+    }
+  }
+}

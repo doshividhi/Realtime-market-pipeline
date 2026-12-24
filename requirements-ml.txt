@@ -1,0 +1,5 @@
+# Forecasting (not needed to run the pipeline)
+-r requirements.txt
+scikit-learn==1.10.0
+torch==2.16.0
+matplotlib==3.11.2
