@@ -1,6 +1,6 @@
 # Real-Time Market Pipeline
 
-![CI](https://github.com/doshividhi/Stock-Price-Prediction/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/doshividhi/Realtime-market-pipeline/actions/workflows/ci.yml/badge.svg)
 
 A streaming data pipeline for crypto trades, plus volatility forecasting on **1,031,263 real
 BTC/USD minutes**.
@@ -108,8 +108,8 @@ You need [Docker Desktop](https://www.docker.com/products/docker-desktop/) (free
 education use).
 
 ```bash
-git clone https://github.com/doshividhi/Stock-Price-Prediction
-cd Stock-Price-Prediction
+git clone https://github.com/doshividhi/Realtime-market-pipeline
+cd Realtime-market-pipeline
 docker compose up --build                   # real-history replay in real time, shifted to "now"
 SOURCE=coinbase docker compose up --build   # or: the live Coinbase market (BTC, ETH, SOL)
 ```
